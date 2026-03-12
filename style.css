@@ -1,0 +1,47 @@
+:root {
+    --ivory: #F7F4EF;
+    --forest: #1A261F;
+    --gold: #D6BFA3;
+}
+
+body { 
+    background-color: var(--ivory); 
+    color: var(--forest); 
+    font-family: 'Montserrat', sans-serif;
+    overflow-x: hidden;
+}
+
+h1, h2, h3 { font-family: 'Playfair Display', serif; }
+
+/* Custom Cursor */
+#cursor {
+    width: 20px; height: 20px;
+    background: var(--gold);
+    border-radius: 50%;
+    position: fixed;
+    pointer-events: none;
+    z-index: 999;
+    mix-blend-mode: difference;
+    display: none; /* Hide on mobile */
+}
+
+@media (min-width: 768px) { #cursor { display: block; } }
+
+.reveal { opacity: 0; transform: translateY(30px); }
+
+.hero-gradient {
+    background: linear-gradient(to bottom, rgba(26,38,31,0.7), rgba(26,38,31,0.3));
+}
+
+.parallax-bg {
+    background-image: url('https://images.unsplash.com/photo-1559339352-11d035aa65de?q=80&w=1974&auto=format&fit=crop');
+    background-attachment: fixed;
+    background-position: center;
+    background-size: cover;
+}
+
+/* Menu Grid Styling */
+#menuOverlay span {
+    font-weight: 300;
+    letter-spacing: 1px;
+}
